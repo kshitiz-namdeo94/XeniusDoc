@@ -1,0 +1,1 @@
+"""FastAPI Microservice for DocRAG."""
